@@ -1,1 +1,1 @@
-Welcome to the sixcolors wiki!
+Six Colors Game by @vrojo
